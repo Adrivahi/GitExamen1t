@@ -1,6 +1,18 @@
 La vereda de la puerta de atrás
+<<<<<<< HEAD
+A fuego
 Calle Esperanza
 Dulce introducción al caos
 La realidad
 Si te vas
+Otra inútil canción para la paz
 Cerca del suelo
+=======
+A fuego
+Calle Esperanza
+Dulce introducción al caos
+La realidad
+Si te vas
+Otra inútil canción para la paz
+Cerca del suelo
+>>>>>>> prueba
